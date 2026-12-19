@@ -1,6 +1,7 @@
 ---
 authors:
 - ankit
+bluesky_url: https://bsky.app/profile/ankit.dumatics.com/post/3n4yfuj76au2d
 bsky: true
 categories:
 - कवितायेँ
